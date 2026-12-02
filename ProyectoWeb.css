@@ -1,0 +1,186 @@
+/*
+    Inicios del Proyecto Web
+    Ivan Perez de tudela 26/11/2016
+*/
+
+body {
+    background-image: url(./Fondo.jpg);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+h1 {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: center;
+    text-decoration: none;
+    color: black;
+    padding: 20px;
+    border-radius: 35%;
+    text-decoration-color: aqua;
+}
+
+.Personalización {
+    display: flex;
+    justify-content: center;
+
+    img {
+        width: -5rem;
+        height: 10rem;
+    }
+}
+
+html {
+    box-sizing: border-box;
+    font-size: 62.5%;
+    /* 1REM = 10 píxeles */
+    scroll-behavior: smooth;
+}
+
+body {
+    font-size: 1.6rem;
+    /*Para que todo el texto tenga 16 píxeles */
+    width: 90%;
+    margin: auto;
+}
+
+h1 {
+    font-size: 3rem;
+    /* 4rem = 40 píxeles */
+}
+
+header,footer {
+    background-color: #2CA6DB;
+    padding: 2rem;
+    justify-content: space-around;
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+section {
+    background-color: #2ca7db77;
+
+    h2 {
+        background-color: #57a2c2;
+        border-bottom: 5px dotted black;
+    }
+
+    * {
+        padding: 1rem;
+    }
+
+    border-radius: 1rem;
+    transition: 1s;
+}
+
+section:hover {
+    box-shadow: 0 5px 20px gray;
+    opacity: 0.8;
+    filter: grayscale(1);
+    animation: aparecer 2s;
+}
+
+.contenido {
+    display: flex;
+    gap: 1rem;
+
+    img {
+        width: 50%;
+    }
+}
+
+main {
+    width: 80%;
+    margin: auto;
+    cursor: url(Proyecto_Web_Multimedia/cursor1.cur), auto;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+
+    a {
+        text-decoration: none;
+        color: white;
+        padding: 1rem;
+    }
+
+    a:hover {
+        background-color: #2CA6DB;
+    }
+}
+
+section {
+    animation: revelarScroll linear both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 100%;
+}
+
+nav {
+    display: grid;
+    grid-auto-flow: column;
+    text-align: center;
+}
+
+.Rangos {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    cursor: url(Proyecto_Web_Multimedia/cursor2.cur), auto;
+    img {
+        width: 10%;
+    }
+}
+
+table {
+    background-image:
+        linear-gradient(to bottom,
+            rgba(0, 0, 255, 0.51), white);
+    border-collapse: collapse;
+    border: 3px solid black;
+    margin: auto;
+    width: 70%;
+    margin-top: 50px;
+    caption-side: bottom;
+}
+
+caption {
+    margin: 10px;
+}
+
+th {
+    background-color: black;
+    color: white;
+    padding: 10px;
+    text-transform: uppercase;
+}
+
+td {
+    text-align: center;
+    padding: 10px;
+}
+
+.map-card {
+    background: #182e7f;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 20px;
+    box-shadow: var(--shadow)
+}
+
+@font-face {
+    font-family: "DonMoises";
+    src: url(./fonts/DonMoise.ttf);
+}
+
+.Contac {
+    display: flex;
+    align-items: center;
+    border: 1px solid white;
+    border-radius: 2rem;
+    cursor: url(Proyecto_Web_Multimedia/cursor3.cur), auto;
+    img {
+        width: 28px;
+    }
+}
